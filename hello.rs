@@ -1,12 +1,12 @@
-// fn main(){
-//     println!("Hello Boss!");
+fn main(){
+    println!("Hello Boss!");
     
-//     // primitive data types
-//     let a: i32 = 3;
-//     println!("Value of a = {}",a);
+    // primitive data types
+    let a: i32 = 3;
+    println!("Value of a = {}",a);
     
-//     let letter: char ='b';
-//     println!("Letter choosen was {}",letter);
+    let letter: char ='b';
+    println!("Letter choosen was {}",letter);
 
 //     // Arrays
 
