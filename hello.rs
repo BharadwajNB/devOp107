@@ -8,7 +8,7 @@ fn main(){
     let letter: char ='b';
     println!("Letter choosen was {}",letter);
 
-//     // Arrays
+    Arrays
 
 //     let number: [i32; 5] = [1,2,3,4,5];
 //     println!("Array values: {:?}",number);
